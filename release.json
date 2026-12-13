@@ -1,9 +1,9 @@
 {
-  "version": "0.5.11",
-  "descriptorSha256": "d10be7c8063dbe764253c3a64fd608b6e7991a798937734aead8bacca17b3184",
+  "version": "0.5.12",
+  "descriptorSha256": "1dace0b6eb4ea71fdccce05a60d742a7814de696ac90dc055e3a3d6607aa25dc",
   "files": {
-    "uhuu-components.es.js": "02ce99f190fd86e6aa195fc74d594b177a5d3e6e9b62753b3e63c63646482506",
-    "uhuu-components.umd.cjs": "89e20a322a8d35eaeca933fba90ae30118c6ae7c49085b727dd18798a1639f84",
+    "uhuu-components.es.js": "933625e4c0325c097db23bf6db4bd29d040637d22c657c956afb71b2c0aa330d",
+    "uhuu-components.umd.cjs": "d76fc352896ecb8381f72954af43462d56f3c5ad7b5f341b27f79d899658ff8f",
     "index.d.ts": "6c6c37492e5584fd33f262200ca71421b232a33a78b6a0e05ff3b357f39ee9b4",
     "cli.js": "f2d50b3979a545414e2b0f52db472bc42229afb9e84b6343f9aea53798931c68"
   }
